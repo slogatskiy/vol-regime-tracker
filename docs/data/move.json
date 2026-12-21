@@ -1,33 +1,17 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-21",
   "source": "ICE BofA MOVE Index via Yahoo Finance (^MOVE)",
   "source_url": "https://finance.yahoo.com/quote/%5EMOVE",
-  "current": 92.36,
+  "current": 86.92,
   "week52_high": 115.02,
   "week52_low": 55.77,
-  "avg_90d": 89.8,
+  "avg_90d": 90.5,
   "thresholds": {
     "watch": 90,
     "regime": 100
   },
-  "days_above_watch_90d": 51,
+  "days_above_watch_90d": 52,
   "series": [
-    {
-      "date": "2021-12-15",
-      "value": 74.06
-    },
-    {
-      "date": "2021-12-16",
-      "value": 69.1
-    },
-    {
-      "date": "2021-12-17",
-      "value": 72.46
-    },
-    {
-      "date": "2021-12-20",
-      "value": 77.02
-    },
     {
       "date": "2021-12-21",
       "value": 79.52
@@ -4991,6 +4975,26 @@
     {
       "date": "2026-12-14",
       "value": 92.36
+    },
+    {
+      "date": "2026-12-15",
+      "value": 92.6
+    },
+    {
+      "date": "2026-12-16",
+      "value": 86.56
+    },
+    {
+      "date": "2026-12-17",
+      "value": 87.84
+    },
+    {
+      "date": "2026-12-18",
+      "value": 87.04
+    },
+    {
+      "date": "2026-12-21",
+      "value": 86.92
     }
   ]
 }
